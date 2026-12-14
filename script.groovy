@@ -6,7 +6,7 @@ def buildJar() {
     echo "Building the application..."
 
     withEnv(['JAVA_HOME=/opt/java8', 'PATH+JDK=/opt/java8/bin']) {
-        sh 'mvn clean package'
+        sh 'mvn -B -ntp clean package'
     }
 }
 
